@@ -38,7 +38,7 @@ JWT_SECRET=53b1b0203a94bd4e4cbff3dc96bab5301c6281fe83226a6aef71e9ca03c32286c65ef
 
 4. Run backend server:
 ```bash
-npm run dev
+npm start
 ```
 
 ### Frontend
